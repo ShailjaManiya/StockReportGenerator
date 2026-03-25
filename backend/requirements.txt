@@ -1,0 +1,37 @@
+fastapi==0.115.0
+uvicorn[standard]==0.32.0
+motor==3.6.0
+pymongo>=4.9,<4.10
+pydantic==2.9.2
+pydantic-settings==2.6.1
+python-jose[cryptography]==3.3.0
+PyJWT==2.9.0
+python-multipart==0.0.12
+email-validator==2.2.0
+
+# RAG and Vector DB
+langchain==0.3.0
+langchain-openai>=0.2.0
+langchain-community==0.3.0
+langgraph==0.2.40
+chromadb==0.4.24
+# chromadb==0.5.0
+openai>=1.12.0,<2.0.0
+
+# Document Processing
+pypdf==5.1.0
+python-docx==1.1.2
+beautifulsoup4==4.12.3
+lxml==5.3.0
+requests==2.32.3
+aiohttp==3.10.11
+aiofiles==25.1.0
+
+# WebSocket support
+websockets==15.0.1
+
+# Rate Limiting
+slowapi==0.1.9
+
+gunicorn
+uvicorn

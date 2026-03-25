@@ -1,0 +1,28 @@
+name = "bse-announcements-worker"
+main = "src/index.ts"
+compatibility_date = "2024-11-06"
+compatibility_flags = ["nodejs_compat"]
+
+# Cron trigger for daily execution at 11 PM UTC (23:00 UTC)
+[triggers]
+crons = ["0 23 * * *"]
+
+# KV namespace for storing processed PDF URLs
+# For local development, create a preview namespace:
+# wrangler kv:namespace create "PROCESSED_PDFS" --preview
+# For production, create a namespace:
+# wrangler kv:namespace create "PROCESSED_PDFS"
+# Then uncomment and add the ID below
+# [[kv_namespaces]]
+# binding = "PROCESSED_PDFS"
+# id = "your-namespace-id-here"
+# preview_id = "your-preview-namespace-id-here"
+
+# Environment variables
+[vars]
+BSE_ANNOUNCEMENTS_URL = "https://www.bseindia.com/investor_relations/announcement.html"
+
+# Secrets (set via: wrangler secret put BACKEND_API_URL)
+# BACKEND_API_URL should be set as a secret, not in vars
+# Run: wrangler secret put BACKEND_API_URL
+
